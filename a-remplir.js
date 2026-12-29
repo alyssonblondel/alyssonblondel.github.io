@@ -23,7 +23,7 @@ window.INFOS = {
 
   // ───── RÉALISATION 1 : Refonte du site CIET Pharma ─────
   ciet: {
-    image: "",
+    image: "ciet-pharma.png",
     images: ["", "", ""],
     lien: "",
     outils: "",
