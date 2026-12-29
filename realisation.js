@@ -14,7 +14,7 @@ const bloc=x=>{
   el.append(...lignes.map(l=>{const li=document.createElement('li');li.textContent=l.replace(/^[-*•]\s+/,'');return li}));
   return el;
 };
-for(const cle of ['contexte','objectifs','role','resultat']){
+for(const cle of ['contexte','objectifs','sommaire','role','resultat']){
   const t=txt(infos[cle]);
   if(!t)continue;
   $(cle).querySelector('div').replaceChildren(...t.split(/\n\s*\n/).map(bloc));

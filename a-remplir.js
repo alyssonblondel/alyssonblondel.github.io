@@ -9,6 +9,7 @@
 //  outils    séparés par des virgules, ex. "WordPress, Photoshop"
 //  contexte  le besoin de départ, en 2 ou 3 phrases
 //  objectifs les buts du projet
+//  sommaire  les rubriques (gazette seulement)
 //  role      ce que vous avez fait (remplace la phrase tirée du CV)
 //  resultat  ce que le projet a apporté, avec un chiffre si possible
 //
@@ -46,11 +47,22 @@ window.INFOS = {
     image: "",
     images: ["", "", ""],
     lien: "",
-    outils: "",
-    contexte: ``,
-    objectifs: ``,
-    role: ``,
-    resultat: ``,
+    outils: "InDesign",
+    contexte: `La gazette s’adresse aux collaborateurs du groupe MMS (JRI, JRI-TMI et CIET Pharma). Je l’ai relancée en 2023, à mon arrivée chez JRI, pour offrir à tous un support accessible, qui relaie l’information et fait vivre les moments partagés entre collègues.`,
+    objectifs: `- Faire circuler l’information entre les trois sociétés
+- Mettre l’humain en lumière
+- Créer du lien entre collaborateurs`,
+    sommaire: `- Point RH : arrivées, naissances, anniversaires professionnels
+- Succès commerciaux : les plus belles commandes
+- LinkedIn et médias : nos publications et nos retombées
+- Nouveautés : produits et mises à jour de logiciels
+- Actualités du groupe : un point par société
+- Portrait : un collaborateur en interview`,
+    role: `- Relance et pilotage du projet
+- Collecte des informations auprès des équipes
+- Interviews et rédaction
+- Mise en page sur InDesign`,
+    resultat: `Une meilleure communication entre les services et des collaborateurs plus engagés, qui sont nombreux à partager leurs photos et à alimenter la gazette.`,
   },
 
   // ───── RÉALISATION 3 : PLV, vitrophanie et flocage ─────
