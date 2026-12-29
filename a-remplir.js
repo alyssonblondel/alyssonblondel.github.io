@@ -71,10 +71,21 @@ window.INFOS = {
     images: ["pote2pote-sweat.jpg", "pote2pote-tshirt.jpg", ""],
     lien: "",
     outils: "",
-    contexte: ``,
-    objectifs: ``,
-    role: ``,
-    resultat: ``,
+    contexte: `Beaucoup de mes amis, je les ai rencontrés par d’autres amis. On est donc toujours à une personne d’une nouvelle rencontre : c’est de là qu’est née Pote2Pote.
+
+La marque commence par des vêtements et des stickers, avant des événements où l’on vient avec un pote, ou en solo, pour rencontrer de nouvelles personnes.`,
+    objectifs: `- Faire connaître la marque par le bouche-à-oreille
+- Créer des vêtements en quantités limitées, vendus à terme en ligne et lors d’événements
+- Organiser un premier événement en 2027`,
+    role: `Projet mené seule.
+
+- Concept et positionnement de la marque
+- Création du logo
+- Prototypes de vêtements et stickers
+- Sélection des fabricants et tests de qualité textile`,
+    resultat: `- Premiers prototypes réalisés
+- Stickers distribués à mes amis
+- Tests de fabricants en cours`,
   },
 
 };
