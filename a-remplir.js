@@ -44,7 +44,7 @@ window.INFOS = {
 
   // ───── RÉALISATION 2 : Communication interne : gazette JRI ─────
   gazette: {
-    image: "",
+    image: "gazette-jri.jpg",
     images: ["", "", ""],
     lien: "",
     outils: "InDesign",
