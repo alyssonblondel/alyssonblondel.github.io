@@ -68,7 +68,7 @@ window.INFOS = {
   // ───── RÉALISATION 4 : Pote2Pote ─────
   pote2pote: {
     image: "pote2pote.jpg",
-    images: ["pote2pote-sweat.jpg", "pote2pote-tshirt.jpg", "pote2pote-stickers.jpg"],
+    images: ["pote2pote-sweat.jpg", "pote2pote-tshirt.jpg", "pote2pote-telephone.jpg"],
     lien: "",
     outils: "",
     contexte: `Beaucoup de mes amis, je les ai rencontrés par d’autres amis. On est donc toujours à une personne d’une nouvelle rencontre : c’est de là qu’est née Pote2Pote.
