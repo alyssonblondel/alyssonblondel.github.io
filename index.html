@@ -39,7 +39,8 @@ nav a:hover{background:var(--soft)}nav a[aria-current]{background:var(--sky);fon
 .who{grid-column:span 4;background:var(--sky);padding:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .who>div{padding:clamp(24px,4vw,56px);display:grid;gap:18px;align-content:center}
 .who .job{font-size:clamp(19px,2vw,23px);font-weight:600;line-height:1.35}
-.who svg{display:block;width:100%;height:100%;min-height:clamp(230px,38vw,440px)}
+.hello{display:block;font-size:clamp(20px,2.3vw,27px);letter-spacing:-.01em;margin-bottom:10px}
+.who .mosaic{display:block;width:100%;align-self:center;padding:clamp(24px,3vw,40px) clamp(24px,3vw,40px) clamp(24px,3vw,40px) 0}.mosaic text{font:700 21px Onest,system-ui,sans-serif;letter-spacing:-.01em}
 .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 section{padding-top:clamp(56px,8vw,104px)}
 .lead{font-size:clamp(21px,2.6vw,30px);line-height:1.4;letter-spacing:-.01em;max-width:34em}
@@ -82,7 +83,7 @@ summary h3{display:block}.org{display:block;font-weight:600}
 html{scroll-padding-top:128px}
 .bar .in{flex-wrap:wrap;gap:0 12px;padding-block:8px 6px}.bar .btn{margin-left:auto}
 nav{order:3;width:100%;margin:4px 0 0;overflow-x:auto;scrollbar-width:none}nav a{flex:none}}
-@media(max-width:760px){.who,.contact,.edu,.cols,.hob{grid-template-columns:minmax(0,1fr)}.duo{gap:12px}.hob{gap:12px}.contact svg{width:180px;justify-self:end;margin:-6px 0 -8px}.next ul{grid-template-columns:minmax(0,1fr)}.hob>.next{align-items:start}.jobs article{grid-template-columns:minmax(0,1fr)}.hero,.jobs,.edu,.cols{gap:12px}.work{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}summary{grid-template-columns:minmax(0,1fr) 24px}summary .when{grid-column:1/-1}.jobs details ul{padding-left:20px}}
+@media(max-width:760px){.who,.contact,.edu,.cols,.hob{grid-template-columns:minmax(0,1fr)}.duo{gap:12px}.hob{gap:12px}.who .mosaic{padding:0 20px 20px}.contact svg{width:180px;justify-self:end;margin:-6px 0 -8px}.next ul{grid-template-columns:minmax(0,1fr)}.hob>.next{align-items:start}.jobs article{grid-template-columns:minmax(0,1fr)}.hero,.jobs,.edu,.cols{gap:12px}.work{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}summary{grid-template-columns:minmax(0,1fr) 24px}summary .when{grid-column:1/-1}.jobs details ul{padding-left:20px}}
 @media(max-width:520px){.shot .tag{left:8px;bottom:8px;padding:2px 9px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shot svg,.shot img{transition:none}}
 </style>
@@ -94,20 +95,9 @@ nav{order:3;width:100%;margin:4px 0 0;overflow-x:auto;scrollbar-width:none}nav a
 <a class="btn" href="#contact">Me contacter</a></div></header>
 <main>
 <div class="in hero" id="accueil">
-<div class="tile who"><div><h1>Alysson Blondel</h1><p class="job">Chargée de communication et marketing digital</p><p>Mon CV va à l’essentiel. Ici, je vous montre mon travail.</p>
+<div class="tile who"><div><h1><span class="hello">Bonjour, moi c’est</span> Alysson Blondel</h1><p class="job">Chargée de communication et marketing digital</p><p>Mon CV va à l’essentiel. Ici, je vous montre mon travail.</p>
 <p class="go"><a class="btn" href="#realisations">Voir mes réalisations</a><a class="btn alt" href="#contact">Me contacter</a></p></div>
-<svg viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<circle cx="800" cy="150" r="74" fill="var(--sun)"/>
-<path fill="var(--far)" d="M0 250C120 190 190 170 290 215C380 130 470 110 560 190C640 230 700 215 790 180C900 110 1010 130 1080 185C1130 205 1170 190 1200 175V460H0Z"/>
-<path fill="var(--mid)" d="M0 310C160 240 330 235 480 275C640 315 760 240 910 238C1040 236 1130 270 1200 290V460H0Z"/>
-<path fill="var(--near)" d="M0 385C200 330 380 300 610 312C830 322 1010 340 1200 330V460H0Z"/>
-<path fill="var(--path)" d="M470 460C500 415 720 415 735 382C748 352 590 350 612 312L622 312C612 340 800 346 790 388C778 430 640 425 640 460Z"/>
-<path fill="var(--path)" d="M628 304C640 288 715 290 722 268L728 268C730 294 655 292 640 305Z"/>
-<g fill="var(--red)"><path d="M800 318l44 13-44 14z"/><path d="M583 286l32 10-32 10z"/><path d="M740 232l24 7-24 8z"/></g>
-<g stroke="var(--sun)" stroke-linecap="round"><path stroke-width="5" d="M800 316v68"/><path stroke-width="4" d="M583 285v47"/><path stroke-width="3" d="M740 231v35"/></g>
-<g fill="var(--front)"><path d="M0 425C120 385 250 400 380 460H0Z"/><path d="M1200 400C1080 385 960 415 880 460H1200Z"/>
-<path d="M150 410V330h8v80z"/><ellipse cx="154" cy="300" rx="36" ry="56"/><path d="M232 415V360h7v55z"/><ellipse cx="235" cy="340" rx="25" ry="39"/><path d="M1056 410V320h9v90z"/><ellipse cx="1060" cy="285" rx="40" ry="62"/></g>
-</svg></div>
+<svg class="mosaic" viewBox="0 0 532 412" aria-hidden="true"><rect x="0" y="0" width="260" height="128" rx="22" fill="#fff"/><rect x="20" y="22" width="220" height="42" rx="21" fill="#f4f4f8"/><circle cx="44" cy="41" r="8" fill="none" stroke="#2140b4" stroke-width="4"/><path d="M50 47l7 7" stroke="#2140b4" stroke-width="4" stroke-linecap="round"/><rect x="68" y="38" width="104" height="9" rx="4.5" fill="#8fa5f0"/><text x="20" y="108" fill="#14205a" text-anchor="start">SEO</text><rect x="272" y="0" width="260" height="128" rx="22" fill="#ee4326"/><path d="M296 26h64a16 16 0 0 1 16 16v18a16 16 0 0 1-16 16h-40l-16 14V76h-8a16 16 0 0 1-16-16V42a16 16 0 0 1 16-16z" transform="translate(12 -8)" fill="#fff"/><path d="M340 60c-22-13-16-28-7-28 4 0 7 4 7 6 0-2 3-6 7-6 9 0 15 15-7 28z" fill="#ee4326"/><circle cx="446" cy="44" r="24" fill="#f9c5cf"/><circle cx="484" cy="44" r="24" fill="#14205a"/><text x="292" y="108" fill="#fff" text-anchor="start">Réseaux sociaux</text><rect x="0" y="140" width="170" height="272" rx="22" fill="#2140b4"/><g transform="rotate(-7 85 236)"><rect x="35" y="176" width="100" height="96" rx="8" fill="#fff"/><rect x="49" y="192" width="52" height="8" rx="4" fill="#14205a"/><rect x="49" y="208" width="72" height="6" rx="3" fill="#8fa5f0"/><path d="M25 220l60 38 60-38v58a12 12 0 0 1-12 12H37a12 12 0 0 1-12-12z" fill="#f9c5cf"/><path d="M28 287l42-36M142 287l-42-36" stroke="#14205a" stroke-width="4" stroke-linecap="round"/></g><text x="20" y="388" fill="#fff" text-anchor="start">E-mailing</text><rect x="182" y="140" width="350" height="128" rx="22" fill="#c9d4fb"/><clipPath id="ev"><rect x="182" y="140" width="350" height="128" rx="22"/></clipPath><g clip-path="url(#ev)"><path d="M330 268c20-50 90-70 130-56s60-10 90-6v62z" fill="#2140b4"/><path d="M376 268c16-26 70-20 74-40h10c4 20-40 22-36 40z" fill="#fde3dc"/></g><path d="M456 228v-62" stroke="#14205a" stroke-width="5" stroke-linecap="round"/><path d="M458 166l44 14-44 14z" fill="#ee4326"/><text x="202" y="212" fill="#14205a" text-anchor="start">Événements</text><rect x="182" y="280" width="169" height="132" rx="22" fill="#14205a"/><circle cx="216" cy="322" r="18" fill="#f9c5cf"/><rect x="246" y="304" width="36" height="36" rx="8" fill="#ee4326"/><path d="M298 340l20-36 20 36z" fill="#8fa5f0"/><text x="202" y="388" fill="#fff" text-anchor="start">Création</text><rect x="363" y="280" width="169" height="132" rx="22" fill="#fff1e6"/><g transform="translate(388.0 280.7) scale(0.527)"><path d="M60 96V44c14 10 34 10 46-4l52 38c14 9 46 8 56 20 5 6 6 14 6 20H60z" fill="#ee4326"/><path d="M52 116h170c0 14-8 20-20 20H64c-8 0-12-8-12-20z" fill="#fff"/><path d="M60 96c30 12 60 14 90 22H60z" fill="#14205a"/><path d="M118 62l16-12M134 74l16-12M150 85l15-11" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M10 60h32M0 84h40M16 108h24" stroke="#2140b4" stroke-width="6" stroke-linecap="round"/></g><text x="383" y="388" fill="#14205a" text-anchor="start">Et le sport !</text></svg></div>
 </div>
 <section id="realisations"><div class="in"><h2>Réalisations</h2>
 <div class="work">
