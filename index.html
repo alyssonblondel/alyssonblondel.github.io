@@ -62,8 +62,9 @@ h3+p{font-weight:600}
 .row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,2vw,28px);align-items:center}.row svg{height:auto;width:clamp(72px,8vw,96px);margin:0;align-self:center}.hob .row h3{font-size:clamp(22px,2.6vw,30px)}
 .box svg{height:auto;width:76px}.box ul{margin-top:auto}
 .hob>.next{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center;background:#c9d4fb;color:#14205a}.next svg{display:block;width:clamp(60px,7vw,80px)}.next ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 28px;margin-top:14px}.next li{border-top:1px solid #14205a59;padding-top:12px;line-height:1.4}.next strong{display:block;font-size:20px}.next .mois{display:block;color:#2140b4;font-weight:700}
-.contact{background:var(--blue);color:#fff;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px clamp(28px,5vw,72px);align-items:center;padding:clamp(22px,2.6vw,32px)}.contact h2{margin:0;font-size:clamp(26px,2.6vw,32px)}
-dl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}dt{font-size:15px}dd{font-size:19px;font-weight:600;overflow-wrap:anywhere}.contact a{color:inherit;display:inline-block;padding-block:6px;margin-block:-6px}
+.contact{background:var(--blue);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;overflow:hidden;padding:clamp(24px,3.4vw,44px)}.contact h2{margin:0 0 10px;font-size:clamp(28px,3.4vw,40px)}
+.contact p{max-width:46ch}.contact svg{display:block;width:clamp(190px,23vw,270px)}
+.joindre{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;max-width:none!important}.joindre a{display:block;border-radius:99px;padding:11px 22px;font-weight:700;text-decoration:none;border:2px solid #f9c5cf;color:#fff;overflow-wrap:anywhere}.joindre #email a{background:#f9c5cf;color:#14205a}.joindre a:hover{background:#fff;border-color:#fff;color:#14205a}
 footer{padding-block:36px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}footer a{color:inherit;padding-block:10px}
 .work{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 16px}
 figure{margin:0}.shot{position:relative;border-radius:22px;overflow:hidden}
@@ -81,7 +82,7 @@ summary h3{display:block}.org{display:block;font-weight:600}
 html{scroll-padding-top:128px}
 .bar .in{flex-wrap:wrap;gap:0 12px;padding-block:8px 6px}.bar .btn{margin-left:auto}
 nav{order:3;width:100%;margin:4px 0 0;overflow-x:auto;scrollbar-width:none}nav a{flex:none}}
-@media(max-width:760px){.who,.contact,.edu,.cols,.hob{grid-template-columns:minmax(0,1fr)}.duo{gap:12px}.hob{gap:12px}dl{display:grid}.next ul{grid-template-columns:minmax(0,1fr)}.hob>.next{align-items:start}.jobs article{grid-template-columns:minmax(0,1fr)}.hero,.jobs,.edu,.cols{gap:12px}.work{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}summary{grid-template-columns:minmax(0,1fr) 24px}summary .when{grid-column:1/-1}.jobs details ul{padding-left:20px}}
+@media(max-width:760px){.who,.contact,.edu,.cols,.hob{grid-template-columns:minmax(0,1fr)}.duo{gap:12px}.hob{gap:12px}.contact svg{width:180px;justify-self:end;margin:-6px 0 -8px}.next ul{grid-template-columns:minmax(0,1fr)}.hob>.next{align-items:start}.jobs article{grid-template-columns:minmax(0,1fr)}.hero,.jobs,.edu,.cols{gap:12px}.work{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}summary{grid-template-columns:minmax(0,1fr) 24px}summary .when{grid-column:1/-1}.jobs details ul{padding-left:20px}}
 @media(max-width:520px){.shot .tag{left:8px;bottom:8px;padding:2px 9px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shot svg,.shot img{transition:none}}
 </style>
@@ -132,11 +133,9 @@ nav{order:3;width:100%;margin:4px 0 0;overflow-x:auto;scrollbar-width:none}nav a
 <div><div class="tile hob-c box"><svg viewBox="22 20 120 120" aria-hidden="true"><path d="M50 104V62c0-26 18-40 44-40 30 0 46 16 46 42 0 20-8 30-14 40z" fill="#ee4326"/><path d="M50 60c-20-4-30 10-24 24 6 13 20 16 34 12z" fill="#ff7a5f"/><rect x="50" y="108" width="78" height="30" rx="8" fill="#fff"/></svg><h3>Sports de combat</h3><ul><li><strong>Boxe anglaise</strong></li><li><strong>Karaté</strong><span>Ceinture marron</span></li></ul></div></div>
 <div class="tile next"><svg viewBox="0 0 150 150" aria-hidden="true"><rect x="16" y="26" width="118" height="110" rx="16" fill="#fff"/><path d="M16 60V42a16 16 0 0 1 16-16h86a16 16 0 0 1 16 16v18z" fill="#ee4326"/><path d="M46 14v24M104 14v24" stroke="#14205a" stroke-width="9" stroke-linecap="round"/><text x="75" y="109" text-anchor="middle" font-family="Onest,system-ui,sans-serif" font-weight="700" font-size="38" fill="#14205a">2027</text></svg><div><h3>Événements 2027</h3><ul><li><b class="mois">Mars</b><strong>Sine Qua Non</strong><span>Course à pied solidaire</span></li><li><b class="mois">Juin</b><strong>Battle Cancer</strong><span>Fitness, événement caritatif</span></li><li><b class="mois">Octobre</b><strong>Run4Girls</strong><span>Course à pied solidaire</span></li></ul></div></div>
 </div></div></section>
-<section id="contact"><div class="in"><div class="tile contact"><h2>Contact</h2><dl>
-<div><dt>E-mail</dt><dd id="email">À venir</dd></div>
-<div><dt>LinkedIn</dt><dd id="linkedin">À venir</dd></div>
-<div><dt>Ville</dt><dd>Paris</dd></div>
-</dl></div></div></section>
+<section id="contact"><div class="in"><div class="tile contact"><div><h2>On en parle ?</h2><p>Un poste, un projet, une question ? Je suis à Paris et je vous réponds avec plaisir.</p>
+<p class="joindre"><span id="email">E-mail à venir</span><span id="linkedin">LinkedIn à venir</span></p></div>
+<svg viewBox="0 0 260 170" aria-hidden="true"><path d="M8 150C40 96 70 150 96 112" fill="none" stroke="#8fa5f0" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 14"/><g transform="rotate(-8 170 100)"><rect x="112" y="22" width="112" height="92" rx="10" fill="#fff"/><rect x="128" y="40" width="58" height="9" rx="4.5" fill="#14205a"/><rect x="128" y="57" width="80" height="6" rx="3" fill="#8fa5f0"/><path d="M96 70l72 48 72-48v72a14 14 0 0 1-14 14H110a14 14 0 0 1-14-14z" fill="#f9c5cf"/><path d="M99 151l52-44M237 151l-52-44" stroke="#14205a" stroke-width="4" stroke-linecap="round"/></g><circle cx="222" cy="40" r="22" fill="#ee4326"/><path d="M213 40l7 7 12-13" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></section>
 </main>
 <footer><div class="in"><span>Alysson Blondel</span><a href="#accueil">Retour en haut</a></div></footer>
 <!-- Vos infos (e-mail, LinkedIn, images, liens) se modifient dans a-remplir.js, pas ici. -->
@@ -149,7 +148,7 @@ const web=v=>/^https?:\/\//i.test(v)?v:'https://'+v;
 const lien=(href,texte)=>{const a=document.createElement('a');a.href=href;a.textContent=texte;return a};
 const mail=txt(infos.email),li=txt(infos.linkedin);
 if(mail)document.getElementById('email').replaceChildren(lien('mailto:'+mail,mail));
-if(li)document.getElementById('linkedin').replaceChildren(lien(web(li),'Voir mon profil'));
+if(li)document.getElementById('linkedin').replaceChildren(lien(web(li),'Mon profil LinkedIn'));
 for(const f of document.querySelectorAll('figure[data-id]')){
   const p=infos[f.dataset.id]||{},nom=txt(p.image),titre=f.querySelector('h3').textContent;
   if(nom){
