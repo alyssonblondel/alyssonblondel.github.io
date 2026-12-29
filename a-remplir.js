@@ -65,7 +65,7 @@ window.INFOS = {
     resultat: `Une meilleure communication entre les services et des collaborateurs plus engagés, qui sont nombreux à partager leurs photos et à alimenter la gazette.`,
   },
 
-  // ───── RÉALISATION 3 : PLV et vitrophanie ─────
+  // ───── RÉALISATION 3 : Visuels boutique ─────
   plv: {
     image: "gdc-galerie.jpg",
     images: ["gdc-trottoir.jpg", "gdc-panneau.jpg", ""],
