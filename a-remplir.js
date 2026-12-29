@@ -89,9 +89,9 @@ Soldes, promotions, liquidations : à chaque temps fort commercial, l’affichag
     images: ["pote2pote-sweat.jpg", "pote2pote-tshirt.jpg", "pote2pote-telephone.jpg"],
     lien: "",
     outils: "",
-    contexte: `Beaucoup de mes amis, je les ai rencontrés par d’autres amis. On est donc toujours à une personne d’une nouvelle rencontre : c’est de là qu’est née Pote2Pote.
+    contexte: `J’ai rencontré beaucoup de mes amis grâce à d’autres amis. C’est ce qui m’a donné l’idée de Pote2Pote : une marque qui célèbre les rencontres par amis d’amis.
 
-La marque commence par des vêtements et des stickers, avant des événements où l’on vient avec un pote, ou en solo, pour rencontrer de nouvelles personnes.`,
+Elle commence par des vêtements et des stickers. Ensuite viendront des événements, où l’on pourra venir en solo ou avec un pote pour rencontrer de nouvelles personnes.`,
     objectifs: `- Faire connaître la marque par le bouche-à-oreille
 - Créer des vêtements en quantités limitées, vendus à terme en ligne et lors d’événements
 - Organiser un premier événement en 2027`,
