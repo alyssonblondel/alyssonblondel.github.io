@@ -5,11 +5,19 @@ const $=id=>document.getElementById(id),txt=v=>typeof v==='string'?v.trim():'';
 const web=v=>/^https?:\/\//i.test(v)?v:'https://'+v;
 const titre=document.querySelector('h1').textContent;
 
-// Textes : une ligne vide sépare deux paragraphes.
-for(const cle of ['contexte','role','resultat']){
+// Textes : une ligne vide sépare deux paragraphes, un tiret en début de ligne fait une liste.
+const bloc=x=>{
+  const lignes=x.split('\n').map(l=>l.trim()).filter(Boolean),liste=lignes.length&&lignes.every(l=>/^[-*•]\s/.test(l));
+  const el=document.createElement(liste?'ul':'p');
+  if(!liste){el.textContent=lignes.join(' ');return el}
+  el.className='liste';
+  el.append(...lignes.map(l=>{const li=document.createElement('li');li.textContent=l.replace(/^[-*•]\s+/,'');return li}));
+  return el;
+};
+for(const cle of ['contexte','objectifs','role','resultat']){
   const t=txt(infos[cle]);
   if(!t)continue;
-  $(cle).querySelector('div').replaceChildren(...t.split(/\n\s*\n/).map(x=>{const p=document.createElement('p');p.textContent=x.trim();return p}));
+  $(cle).querySelector('div').replaceChildren(...t.split(/\n\s*\n/).map(bloc));
   $(cle).hidden=false;
 }
 

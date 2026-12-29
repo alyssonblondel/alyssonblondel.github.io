@@ -8,8 +8,11 @@
 //  lien      l'adresse du projet en ligne
 //  outils    séparés par des virgules, ex. "WordPress, Photoshop"
 //  contexte  le besoin de départ, en 2 ou 3 phrases
+//  objectifs les buts du projet
 //  role      ce que vous avez fait (remplace la phrase tirée du CV)
 //  resultat  ce que le projet a apporté, avec un chiffre si possible
+//
+//  Pour une liste, commencez chaque ligne par un tiret : - texte
 // ─────────────────────────────────────────────────────────────
 
 window.INFOS = {
@@ -24,8 +27,17 @@ window.INFOS = {
     images: ["", "", ""],
     lien: "",
     outils: "",
-    contexte: ``,
-    role: ``,
+    contexte: `Le site ne reflétait plus l’évolution de l’activité et manquait de clarté dans la présentation des prestations et expertises.`,
+    objectifs: `- Moderniser l’image de marque
+- Structurer les contenus
+- Valoriser les solutions
+- Améliorer l’expérience utilisateur
+- Optimiser le référencement naturel`,
+    role: `- Pilotage de A à Z
+- Rédaction des contenus
+- Arborescence et UX
+- Coordination des équipes
+- SEO et optimisation`,
     resultat: ``,
   },
 
@@ -36,6 +48,7 @@ window.INFOS = {
     lien: "",
     outils: "",
     contexte: ``,
+    objectifs: ``,
     role: ``,
     resultat: ``,
   },
@@ -47,6 +60,7 @@ window.INFOS = {
     lien: "",
     outils: "",
     contexte: ``,
+    objectifs: ``,
     role: ``,
     resultat: ``,
   },
@@ -58,6 +72,7 @@ window.INFOS = {
     lien: "",
     outils: "",
     contexte: ``,
+    objectifs: ``,
     role: ``,
     resultat: ``,
   },
