@@ -70,14 +70,16 @@ window.INFOS = {
     image: "gdc-galerie.jpg",
     images: ["gdc-trottoir.jpg", "gdc-panneau.jpg", ""],
     lien: "",
-    outils: "",
+    outils: "Photoshop, InDesign, Illustrator",
     contexte: `GDC (Galerie Dressing Chaussures) vend des chaussures et des vêtements dans 35 boutiques.
 
-Sur le lieu de vente, tout se joue en quelques secondes : l’affichage doit attirer l’œil, annoncer l’offre et guider jusqu’au bon rayon.`,
-    objectifs: `- Donner envie d’entrer, dès le trottoir
-- Rendre les offres visibles et compréhensibles d’un coup d’œil
-- Aider les clients à se repérer en magasin`,
-    role: `- PLV, vitrophanie et flocage de véhicules
+Soldes, promotions, liquidations : à chaque temps fort commercial, l’affichage doit suivre, en vitrine comme en magasin.`,
+    objectifs: `- Équiper chaque boutique de PLV en lien avec les événements commerciaux du moment
+- Donner envie d’entrer, dès le trottoir
+- Rendre les offres compréhensibles d’un coup d’œil`,
+    role: `- Création des visuels de PLV et de vitrophanie
+- Échanges avec l’imprimeur
+- Flocage d’un camion
 - Shootings et retouches photo pour mettre en valeur les produits`,
     resultat: ``,
   },
