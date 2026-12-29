@@ -71,9 +71,14 @@ window.INFOS = {
     images: ["gdc-trottoir.jpg", "gdc-panneau.jpg", ""],
     lien: "",
     outils: "",
-    contexte: ``,
-    objectifs: ``,
-    role: ``,
+    contexte: `GDC (Galerie Dressing Chaussures) vend des chaussures et des vêtements dans 35 boutiques.
+
+Sur le lieu de vente, tout se joue en quelques secondes : l’affichage doit attirer l’œil, annoncer l’offre et guider jusqu’au bon rayon.`,
+    objectifs: `- Donner envie d’entrer, dès le trottoir
+- Rendre les offres visibles et compréhensibles d’un coup d’œil
+- Aider les clients à se repérer en magasin`,
+    role: `- PLV, vitrophanie et flocage de véhicules
+- Shootings et retouches photo pour mettre en valeur les produits`,
     resultat: ``,
   },
 
