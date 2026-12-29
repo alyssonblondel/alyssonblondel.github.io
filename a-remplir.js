@@ -67,7 +67,7 @@ window.INFOS = {
 
   // ───── RÉALISATION 4 : Pote2Pote ─────
   pote2pote: {
-    image: "pote2pote.jpg",
+    image: "pote2pote-logo.png",
     images: ["pote2pote-sweat.jpg", "pote2pote-tshirt.jpg", "pote2pote-telephone.jpg"],
     lien: "",
     outils: "",
