@@ -65,7 +65,7 @@ window.INFOS = {
     resultat: `Une meilleure communication entre les services et des collaborateurs plus engagés, qui sont nombreux à partager leurs photos et à alimenter la gazette.`,
   },
 
-  // ───── RÉALISATION 3 : PLV, vitrophanie et flocage ─────
+  // ───── RÉALISATION 3 : PLV et vitrophanie ─────
   plv: {
     image: "gdc-galerie.jpg",
     images: ["gdc-trottoir.jpg", "gdc-panneau.jpg", ""],
@@ -79,7 +79,6 @@ Soldes, promotions, liquidations : à chaque temps fort commercial, l’affichag
 - Rendre les offres compréhensibles d’un coup d’œil`,
     role: `- Création des visuels de PLV et de vitrophanie
 - Échanges avec l’imprimeur
-- Flocage d’un camion
 - Shootings et retouches photo pour mettre en valeur les produits`,
     resultat: ``,
   },
