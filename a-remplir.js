@@ -19,8 +19,8 @@
 window.INFOS = {
 
   // ───── CONTACT ─────
-  email: "",
-  linkedin: "",
+  email: "alyssonblondel@hotmail.fr",
+  linkedin: "https://www.linkedin.com/in/alyssonblondel/",
 
   // ───── RÉALISATION 1 : Refonte du site CIET Pharma ─────
   ciet: {
