@@ -147,7 +147,7 @@ const infos=window.INFOS||{},txt=v=>typeof v==='string'?v.trim():'';
 const web=v=>/^https?:\/\//i.test(v)?v:'https://'+v;
 const lien=(href,texte)=>{const a=document.createElement('a');a.href=href;a.textContent=texte;return a};
 const mail=txt(infos.email),li=txt(infos.linkedin);
-if(mail)document.getElementById('email').replaceChildren(lien('mailto:'+mail,mail));
+if(mail)document.getElementById('email').replaceChildren(lien('mailto:'+mail,'M’écrire un e-mail'));
 if(li)document.getElementById('linkedin').replaceChildren(lien(web(li),'Mon profil LinkedIn'));
 for(const f of document.querySelectorAll('figure[data-id]')){
   const p=infos[f.dataset.id]||{},nom=txt(p.image),titre=f.querySelector('h3').textContent;
