@@ -67,8 +67,8 @@ window.INFOS = {
 
   // ───── RÉALISATION 3 : PLV, vitrophanie et flocage ─────
   plv: {
-    image: "",
-    images: ["", "", ""],
+    image: "gdc-galerie.jpg",
+    images: ["gdc-trottoir.jpg", "gdc-panneau.jpg", ""],
     lien: "",
     outils: "",
     contexte: ``,
