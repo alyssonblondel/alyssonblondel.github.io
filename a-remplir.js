@@ -41,8 +41,8 @@ window.INFOS = {
     resultat: ``,
   },
 
-  // ───── RÉALISATION 2 : Leaflets, flyers et supports de vente ─────
-  leaflets: {
+  // ───── RÉALISATION 2 : Communication interne : gazette JRI ─────
+  gazette: {
     image: "",
     images: ["", "", ""],
     lien: "",
